@@ -1,0 +1,1 @@
+(()=>{const key="med-local-stats";function add(k){try{let s=JSON.parse(localStorage.getItem(key)||"{}");s[k]=(s[k]||0)+1;localStorage.setItem(key,JSON.stringify(s))}catch{}}add("Page views");document.addEventListener("click",e=>{const a=e.target.closest("a");if(a&&/^https:\/\/www\.(y8|gamepix)\.com\//.test(a.href))add(a.href)});})();
