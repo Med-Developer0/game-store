@@ -71,5 +71,26 @@ window.GAMES = [
     art: "upcoming",
     description: "A new Med Developer game in development.",
     links: []
+  },
+  {
+    "id": "eggbound",
+    "name": "Eggbound — Run & Hatch",
+    "image": "eggbound.webp",
+    "symbol": "◈",
+    "description": "Explore colorful worlds, escape guardians with stolen eggs, and hatch a collection of magical creatures.",
+    "category": "Upcoming",
+    "art": "upcoming",
+    "links": []
+  },
+  {
+    "id": "reefdrop-rally",
+    "name": "Reefdrop Rally",
+    "image": "reefdrop-rally.webp",
+    "symbol": "≈",
+    "description": "Race down twisting water slides, take daring shortcuts, and compete for the finish.",
+    "category": "Upcoming",
+    "art": "upcoming",
+    "links": []
   }
 ];
+
