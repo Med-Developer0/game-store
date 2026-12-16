@@ -46,11 +46,11 @@ window.GAMES = [
     video: "assets/rift-riot.mp4",
     image: "assets/rift-riot.webp",
     name: "Rift Riot",
-    category: "Upcoming",
+    category: "Fighting",
     symbol: "♫",
     art: "upcoming",
-    description: "A new Med Developer game in development.",
-    links: []
+    description: "Choose your fighter, master powerful special moves and battle challenging opponents in a fast-paced 2D fighting game.",
+    links: [{ platform: "Y8", url: "https://www.y8.com/games/rift_riot" }]
   },
   {
     id: "pawfront",
