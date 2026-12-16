@@ -64,12 +64,13 @@ window.GAMES = [
   },
   {
     id: "luma-blocks",
-    image: "assets/luma-blocks.webp",
+    image: "luma-blocks-retro.webp",
+    video: "luma-blocks-retro.mp4",
     name: "Luma Blocks",
     category: "Upcoming",
     symbol: "▦",
     art: "upcoming",
-    description: "A new Med Developer game in development.",
+    description: "Clear falling blocks in a retro arcade challenge that gets faster every ten lines.",
     links: []
   },
   {
@@ -93,4 +94,5 @@ window.GAMES = [
     "links": []
   }
 ];
+
 
